@@ -1,0 +1,324 @@
+Pipeline started at Thu Mar 12 14:05:51 CET 2026
+Not available: 01_2019.csv
+Not available: 02_2019.csv
+Traceback (most recent call last):
+  File "/Users/fridaaakre/DBA26/oslo-bysykkel/src/download_bysykkel_data.py", line 25, in <module>
+    if save_path.exists() and not (year == current_year and month == current_month):
+                                           ^^^^^^^^^^^^
+NameError: name 'current_year' is not defined
+[NbConvertApp] Converting notebook notebooks/data_understanding.ipynb to notebook
+[NbConvertApp] Writing 66421 bytes to notebooks/data_understanding.ipynb
+[NbConvertApp] Converting notebook notebooks/feature_engineering.ipynb to notebook
+[NbConvertApp] Writing 71959 bytes to notebooks/feature_engineering.ipynb
+[NbConvertApp] Converting notebook notebooks/baseline_models.ipynb to notebook
+[NbConvertApp] Writing 21127 bytes to notebooks/baseline_models.ipynb
+[NbConvertApp] Converting notebook notebooks/prediction_model.ipynb to notebook
+[NbConvertApp] Writing 93577 bytes to notebooks/prediction_model.ipynb
+[NbConvertApp] Converting notebook notebooks/business_evaluation.ipynb to notebook
+[NbConvertApp] Writing 84911 bytes to notebooks/business_evaluation.ipynb
+Step 1: Download latest datasets...
+Step 2: Run data understanding notebook...
+Step 3: Run feature engineering...
+Step 4: Run baseline models...
+Step 5: Train prediction model...
+Step 6: Generate business evaluation outputs...
+
+Pipeline finished successfully.
+Pipeline finished at Thu Mar 12 14:06:22 CET 2026
+-----------------------------
+Pipeline started at Thu Mar 12 14:19:37 CET 2026
+Saved 2019_04.csv
+Saved 2019_05.csv
+Saved 2019_06.csv
+Saved 2019_07.csv
+Saved 2019_08.csv
+Saved 2019_09.csv
+Saved 2019_10.csv
+Saved 2019_11.csv
+Saved 2019_12.csv
+Saved 2020_01.csv
+Saved 2020_02.csv
+Saved 2020_03.csv
+Saved 2020_04.csv
+Saved 2020_05.csv
+Saved 2020_06.csv
+Saved 2020_07.csv
+Saved 2020_08.csv
+Saved 2020_09.csv
+Saved 2020_10.csv
+Saved 2020_11.csv
+Saved 2020_12.csv
+Saved 2021_01.csv
+Saved 2021_02.csv
+Saved 2021_03.csv
+Saved 2021_04.csv
+Saved 2021_05.csv
+Saved 2021_06.csv
+Saved 2021_07.csv
+Saved 2021_08.csv
+Saved 2021_09.csv
+Saved 2021_10.csv
+Saved 2021_11.csv
+Saved 2021_12.csv
+Saved 2022_01.csv
+Saved 2022_02.csv
+Saved 2022_03.csv
+Saved 2022_04.csv
+Saved 2022_05.csv
+Saved 2022_06.csv
+Saved 2022_07.csv
+Saved 2022_08.csv
+Saved 2022_09.csv
+Saved 2022_10.csv
+Saved 2022_11.csv
+Saved 2022_12.csv
+Traceback (most recent call last):
+  File "/Users/fridaaakre/DBA26/oslo-bysykkel/src/download_bysykkel_data.py", line 38, in <module>
+    response = requests.get(url, timeout=30)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/sessions.py", line 746, in send
+    r.content
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/models.py", line 902, in content
+    self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/models.py", line 820, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 1060, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 949, in read
+    data = self._raw_read(amt)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 873, in _raw_read
+    data = self._fp_read(amt, read1=read1) if not fp_closed else b""
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 856, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+           ^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/http/client.py", line 479, in read
+    s = self.fp.read(amt)
+        ^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Step 1: Download latest datasets...
+Traceback (most recent call last):
+  File "/Users/fridaaakre/DBA26/oslo-bysykkel/src/run_pipeline.py", line 24, in <module>
+    subprocess.run(cmd, check=True)
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 1201, in communicate
+    self.wait()
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 2053, in _wait
+    (pid, sts) = self._try_wait(0)
+                 ^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 2011, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Pipeline started at Thu Mar 12 14:21:11 CET 2026
+Saved 2023_01.csv
+Saved 2023_02.csv
+Saved 2023_03.csv
+Saved 2023_04.csv
+Traceback (most recent call last):
+  File "/Users/fridaaakre/DBA26/oslo-bysykkel/src/download_bysykkel_data.py", line 38, in <module>
+    response = requests.get(url, timeout=30)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/sessions.py", line 746, in send
+    r.content
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/models.py", line 902, in content
+    self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/models.py", line 820, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 1060, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 949, in read
+    data = self._raw_read(amt)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 873, in _raw_read
+    data = self._fp_read(amt, read1=read1) if not fp_closed else b""
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 856, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+           ^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/http/client.py", line 479, in read
+    s = self.fp.read(amt)
+        ^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/socket.py", line 706, in readinto
+    def readinto(self, b):
+
+KeyboardInterrupt
+Step 1: Download latest datasets...
+Traceback (most recent call last):
+  File "/Users/fridaaakre/DBA26/oslo-bysykkel/src/run_pipeline.py", line 24, in <module>
+    subprocess.run(cmd, check=True)
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 1201, in communicate
+    self.wait()
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 2053, in _wait
+    (pid, sts) = self._try_wait(0)
+                 ^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 2011, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Pipeline started at Thu Mar 12 14:21:30 CET 2026
+Saved 2023_05.csv
+Saved 2023_06.csv
+Saved 2023_07.csv
+Traceback (most recent call last):
+  File "/Users/fridaaakre/DBA26/oslo-bysykkel/src/download_bysykkel_data.py", line 38, in <module>
+    response = requests.get(url, timeout=30)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/sessions.py", line 746, in send
+    r.content
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/models.py", line 902, in content
+    self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/requests/models.py", line 820, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 1060, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 949, in read
+    data = self._raw_read(amt)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 873, in _raw_read
+    data = self._fp_read(amt, read1=read1) if not fp_closed else b""
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/urllib3/response.py", line 856, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+           ^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/http/client.py", line 479, in read
+    s = self.fp.read(amt)
+        ^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/ssl.py", line 1251, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/ssl.py", line 1103, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Step 1: Download latest datasets...
+Traceback (most recent call last):
+  File "/Users/fridaaakre/DBA26/oslo-bysykkel/src/run_pipeline.py", line 24, in <module>
+    subprocess.run(cmd, check=True)
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 1201, in communicate
+    self.wait()
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 2053, in _wait
+    (pid, sts) = self._try_wait(0)
+                 ^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 2011, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Pipeline started at Thu Mar 12 14:21:45 CET 2026
+Saved 2023_08.csv
+Saved 2023_09.csv
+Saved 2023_10.csv
+Saved 2023_11.csv
+Saved 2023_12.csv
+Saved 2024_01.csv
+Saved 2024_02.csv
+Saved 2024_03.csv
+Saved 2024_04.csv
+Saved 2024_05.csv
+Saved 2024_06.csv
+Saved 2024_07.csv
+Saved 2024_08.csv
+Saved 2024_09.csv
+Saved 2024_10.csv
+Saved 2024_11.csv
+Saved 2024_12.csv
+Saved 2025_01.csv
+Saved 2025_02.csv
+Saved 2025_03.csv
+Saved 2025_04.csv
+Saved 2025_05.csv
+Saved 2025_06.csv
+Saved 2025_07.csv
+Saved 2025_08.csv
+Saved 2025_09.csv
+Saved 2025_10.csv
+Saved 2025_11.csv
+Saved 2025_12.csv
+Saved 2026_01.csv
+Saved 2026_02.csv
+Saved 2026_03.csv
+[NbConvertApp] Converting notebook notebooks/data_understanding.ipynb to notebook
+Step 1: Download latest datasets...
+Step 2: Run data understanding notebook...
+Traceback (most recent call last):
+  File "/Users/fridaaakre/DBA26/oslo-bysykkel/src/run_pipeline.py", line 24, in <module>
+    subprocess.run(cmd, check=True)
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 1201, in communicate
+    self.wait()
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 2053, in _wait
+    (pid, sts) = self._try_wait(0)
+                 ^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/subprocess.py", line 2011, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+[IPKernelApp] WARNING | Parent appears to have exited, shutting down.

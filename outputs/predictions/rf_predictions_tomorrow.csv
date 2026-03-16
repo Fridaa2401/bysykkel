@@ -1,0 +1,292 @@
+date,station_id,station_name,pred_rf
+2026-03-04,377,Tøyenparken,1.82
+2026-03-04,378,Colosseum Kino,-0.41
+2026-03-04,380,Bentsebrugata,2.27
+2026-03-04,381,Grønlands torg,-1.04
+2026-03-04,382,Stensgata,1.97
+2026-03-04,383,Arkitekt Rivertz Plass,5.93
+2026-03-04,384,Vår Frelsers gravlund,1.81
+2026-03-04,385,Søndre gate,5.02
+2026-03-04,386,Slemdalsveien,-0.24
+2026-03-04,387,Studenterlunden,-1.66
+2026-03-04,388,Skovveien,1.81
+2026-03-04,389,Pilestredet Studenthus,-1.52
+2026-03-04,390,Saga Kino,-1.03
+2026-03-04,391,Colletts gate 31,-0.35
+2026-03-04,392,Sjøsiden 2 ved fontenen,2.33
+2026-03-04,393,Hans Nielsen Hauges plass,1.81
+2026-03-04,394,Bjølsen Studentby,1.35
+2026-03-04,395,Frogner Tennisklubb,1.14
+2026-03-04,396,Kirkeristen,-2.07
+2026-03-04,397,Storo Storsenter,0.36
+2026-03-04,398,Ringnes Park,1.72
+2026-03-04,399,Uelands gate,9.36
+2026-03-04,400,OsloMet,-0.7
+2026-03-04,401,Lille Schous plass,0.78
+2026-03-04,402,Lørenveien,1.71
+2026-03-04,403,Parkveien,0.06
+2026-03-04,404,Oslo Handelsgymnasium,-1.03
+2026-03-04,405,Frognerbadet,-3.0
+2026-03-04,406,Carl Berners plass sør,1.73
+2026-03-04,407,Sagene bussholdeplass,1.97
+2026-03-04,408,Tøyen skole,1.14
+2026-03-04,409,John Colletts plass,1.91
+2026-03-04,410,Landstads gate,1.09
+2026-03-04,411,Hasle Torg,1.43
+2026-03-04,412,Jakob kirke,-0.56
+2026-03-04,413,Majorstuen,0.37
+2026-03-04,414,Kontraskjæret,-1.53
+2026-03-04,415,Sinsenveien,3.34
+2026-03-04,416,Tannlegehøyskolen,1.43
+2026-03-04,417,Uranienborgparken,2.27
+2026-03-04,418,Norsk Folkemuseum,-2.07
+2026-03-04,419,Storgata,-2.02
+2026-03-04,420,Bjølsendumpa,8.12
+2026-03-04,421,Alexander Kiellands Plass,0.39
+2026-03-04,422,St. Hanshaugen,0.64
+2026-03-04,423,Schous plass,2.7
+2026-03-04,424,Birkelunden,1.62
+2026-03-04,425,Adamstuen,0.78
+2026-03-04,426,Gimle Kino,-1.53
+2026-03-04,427,Briskeby,1.75
+2026-03-04,428,Olav Kyrres plass,2.27
+2026-03-04,429,Thune,-3.21
+2026-03-04,430,Spikersuppa Vest,-2.07
+2026-03-04,431,Chr. Michelsens Gate,-0.71
+2026-03-04,432,St. Hanshaugen park sør,2.7
+2026-03-04,433,Ila,1.97
+2026-03-04,434,Lindern,-0.38
+2026-03-04,435,Fram-gården,1.81
+2026-03-04,436,Vestkanttorvet,1.97
+2026-03-04,437,Sentrum Scene,-2.26
+2026-03-04,438,BI Nydalen,-2.46
+2026-03-04,439,Mølleparken,4.06
+2026-03-04,440,Lakkegata,3.23
+2026-03-04,441,Vippetangen øst,-2.07
+2026-03-04,442,Vulkan,1.13
+2026-03-04,443,Sjøsiden 1 ved trappen,1.87
+2026-03-04,444,AHO,1.43
+2026-03-04,445,Sjølyst,1.51
+2026-03-04,446,Bislett Stadion,1.81
+2026-03-04,447,Kværnerbyen,-0.38
+2026-03-04,448,Oslo Plaza,-2.5
+2026-03-04,449,Ruseløkkgården,-2.06
+2026-03-04,450,Elisenberg,1.97
+2026-03-04,451,Suhms gate,1.43
+2026-03-04,452,Vippetangen vest,-15.24
+2026-03-04,453,Frogner Stadion,0.78
+2026-03-04,454,Furulund,1.73
+2026-03-04,455,Sofienbergparken sør,2.27
+2026-03-04,456,Frognerstranda,5.06
+2026-03-04,457,Trondheimsveien,1.97
+2026-03-04,458,Jenny Braatens Plass,1.97
+2026-03-04,459,Valkyrieplassen,0.78
+2026-03-04,460,Botanisk Hage sør,2.27
+2026-03-04,461,Vålerenga,1.45
+2026-03-04,462,Stensparken,1.81
+2026-03-04,463,Schous plass trikkestopp,0.35
+2026-03-04,464,Sukkerbiten,11.73
+2026-03-04,465,Bjørvika,-6.04
+2026-03-04,466,Ullevålsalléen,1.55
+2026-03-04,468,Skillebekk,1.73
+2026-03-04,469,Studentparlamentet,-0.38
+2026-03-04,470,St. Hanshaugen park nord,5.76
+2026-03-04,471,Marienlyst,0.32
+2026-03-04,472,Arendalsgata,1.9
+2026-03-04,473,Majorstuveien,2.3
+2026-03-04,474,Blindern studentparkering,-1.68
+2026-03-04,475,Hausmanns bru,1.51
+2026-03-04,476,Edvard Storms gate,0.25
+2026-03-04,477,Møllergata,-8.76
+2026-03-04,478,Jernbanetorget,2.34
+2026-03-04,479,Tjuvholmen,-7.93
+2026-03-04,480,Helga Helgesens plass,2.85
+2026-03-04,481,Rådhusgata,-1.63
+2026-03-04,482,Nydalen,0.24
+2026-03-04,483,Hausmanns gate,-1.07
+2026-03-04,484,Karenslyst allé,-2.46
+2026-03-04,485,Sommerfrydhagen,2.27
+2026-03-04,486,Blindern Studenthus,2.7
+2026-03-04,487,Carl Berners plass nord,2.7
+2026-03-04,488,Torshovparken vest,4.61
+2026-03-04,489,Torggata,-0.66
+2026-03-04,491,Brugata,-1.05
+2026-03-04,492,Goethe Institut,0.84
+2026-03-04,493,Sofienbergparken nordvest,1.45
+2026-03-04,494,Rådhusbrygge 4,-10.88
+2026-03-04,495,Vaterlandsparken,-1.68
+2026-03-04,496,Fysikkbygningen,-2.46
+2026-03-04,497,Sirkustomta,1.97
+2026-03-04,498,HasleLinje,-3.23
+2026-03-04,499,Bjerregaards gate,2.27
+2026-03-04,500,Anker Hotel,1.81
+2026-03-04,501,Krebs' gate,4.38
+2026-03-04,502,Ullevål sykehus,1.43
+2026-03-04,503,Fagerheimgata,2.74
+2026-03-04,505,Marienlystparken,1.97
+2026-03-04,506,Botanisk Hage vest,2.27
+2026-03-04,507,Jens Bjelkes Gate,3.37
+2026-03-04,508,Majorstuen T-bane,-0.61
+2026-03-04,509,Kjeld Stubs gate,-2.07
+2026-03-04,511,Henrik Ibsens gate,-1.07
+2026-03-04,512,Ensjø T-bane,1.97
+2026-03-04,513,Bøkkerveien,-1.68
+2026-03-04,514,Sofienberggata,1.73
+2026-03-04,515,Olav Vs gate,-22.36
+2026-03-04,516,Finnmarksgata,1.81
+2026-03-04,517,Tåsenløkka,1.14
+2026-03-04,518,Schwensens gate,2.33
+2026-03-04,519,Thomas Heftyes plass,2.27
+2026-03-04,521,Jess Carlsens gate,1.87
+2026-03-04,522,Mandalls gate,1.81
+2026-03-04,523,Tøyenbekken,-2.07
+2026-03-04,524,Volvat,2.04
+2026-03-04,525,Myraløkka Øst,2.7
+2026-03-04,526,Lille Grensen,-1.09
+2026-03-04,527,Biskop Gunnerus' gate,0.26
+2026-03-04,528,Nedre Slottsgate,-7.33
+2026-03-04,529,Friggfeltet,-2.07
+2026-03-04,530,Holbergs plass,-0.1
+2026-03-04,531,Monolittveien,-0.44
+2026-03-04,532,Brynseng T-bane,1.73
+2026-03-04,533,Sørvest for Slottsparken,-1.69
+2026-03-04,534,Filipstadveien,-0.12
+2026-03-04,535,Uranienborgveien,1.81
+2026-03-04,536,Diakonhjemmet,-1.54
+2026-03-04,537,St. Olavs gate,0.59
+2026-03-04,538,Bernt Ankers gate,-4.4
+2026-03-04,540,Lilleborgbanen,1.73
+2026-03-04,541,Langkaia,-0.2
+2026-03-04,542,Grünerhagen Nord,2.72
+2026-03-04,543,Fyrstikktorget,-0.73
+2026-03-04,545,Arkaden Sør,-2.63
+2026-03-04,547,Skippergata,-0.41
+2026-03-04,548,Colbjørnsens gate,0.26
+2026-03-04,549,Linaaes gate,-0.05
+2026-03-04,550,Thereses gate,1.97
+2026-03-04,551,Olaf Ryes plass,1.99
+2026-03-04,552,Trelastgata,1.14
+2026-03-04,553,Skråninga,-7.36
+2026-03-04,554,Tåsen Senter,-2.46
+2026-03-04,555,Griffenfeldts gate,0.74
+2026-03-04,556,Pilestredet,0.84
+2026-03-04,557,Akersgata,-11.57
+2026-03-04,558,Dokkveien,-1.49
+2026-03-04,559,Hoffsveien,-2.46
+2026-03-04,560,Gaustad T-bane,0.59
+2026-03-04,561,Kirkeveien,3.43
+2026-03-04,562,Slottsparken Øst,-6.62
+2026-03-04,563,Huitfeldts gate,1.9
+2026-03-04,564,Oscars gate,1.73
+2026-03-04,565,Mailundveien,0.26
+2026-03-04,566,Hoff terrasse holdeplass,0.74
+2026-03-04,567,Forskningsveien,-1.54
+2026-03-04,568,Frognerveien,1.09
+2026-03-04,569,Botanisk hage sør-vest,0.22
+2026-03-04,570,Frøen T-bane,1.14
+2026-03-04,571,Over Rådhusgata,-2.67
+2026-03-04,572,Skøyen,1.62
+2026-03-04,573,Tordenskiolds gate,-3.0
+2026-03-04,574,Annette Thommessens Plass,-2.56
+2026-03-04,575,Sognsveien,1.97
+2026-03-04,576,Dronningens gate,-0.05
+2026-03-04,577,Arkaden Nord,-2.46
+2026-03-04,578,Hallings gate,1.85
+2026-03-04,579,Bogstadveien,1.72
+2026-03-04,580,Georg Morgenstiernes hus,-1.68
+2026-03-04,581,Jordalgata,1.97
+2026-03-04,582,Stavangergata,2.79
+2026-03-04,583,Galgeberg,2.29
+2026-03-04,584,Henrik Wergelands allé,1.81
+2026-03-04,585,Nordre gate,-2.07
+2026-03-04,586,Københavngata busstopp,5.48
+2026-03-04,587,Riddervoldplass,6.35
+2026-03-04,588,Meltzers gate,0.98
+2026-03-04,589,Huk 1,0.22
+2026-03-04,590,Majorstua skole,-1.07
+2026-03-04,591,Grenseveien,2.7
+2026-03-04,592,Badebakken,0.74
+2026-03-04,593,Bjølsen mølle,7.17
+2026-03-04,594,Kampen park Øst,7.56
+2026-03-04,595,Skarpsnoparken,1.8
+2026-03-04,596,Idioten,1.93
+2026-03-04,597,Fredensborg,0.92
+2026-03-04,598,Sofienbergparken nord,1.83
+2026-03-04,599,Paléhaven,0.59
+2026-03-04,600,Dyvekes bru,1.81
+2026-03-04,601,Rolf Wickstrøms vei,2.3
+2026-03-04,602,Jarlsborgveien,0.22
+2026-03-04,603,Frogner plass,2.29
+2026-03-04,605,Økernveien,0.95
+2026-03-04,606,Stockfleths gate,1.13
+2026-03-04,607,Marcus Thranes gate,1.81
+2026-03-04,608,Colletts gate,2.3
+2026-03-04,609,Fred Olsens gate,1.14
+2026-03-04,610,Sotahjørnet,0.59
+2026-03-04,611,Bankplassen,-12.46
+2026-03-04,612,Ensjøveien,7.74
+2026-03-04,613,Schives gate,1.51
+2026-03-04,614,Sinsen T-bane,3.3
+2026-03-04,615,Munkedamsveien,0.25
+2026-03-04,616,Salt,-0.88
+2026-03-04,617,Bjerregaardsgate Øst,3.3
+2026-03-04,618,Bak Niels Treschows hus sør,-3.67
+2026-03-04,619,Bak Niels Treschows hus nord,-1.68
+2026-03-04,620,Bislettgata,12.59
+2026-03-04,621,Torshovdalen øst,2.94
+2026-03-04,622,Pilestredet 63,1.81
+2026-03-04,623,7. juni-plassen,-3.0
+2026-03-04,624,Dælenenggata,0.92
+2026-03-04,625,Spikersuppa Øst,-2.63
+2026-03-04,626,Drammensveien,-7.6
+2026-03-04,627,Skøyen Stasjon,-4.73
+2026-03-04,734,Nylandsveien,-1.37
+2026-03-04,735,Oslo Hospital,4.56
+2026-03-04,737,Munkegata,2.7
+2026-03-04,738,Lodalen busstopp,3.36
+2026-03-04,739,Hammersborg Torg,-0.66
+2026-03-04,742,Hasle,2.32
+2026-03-04,744,Hallénparken,2.27
+2026-03-04,746,Bygdøy allé,-1.17
+2026-03-04,748,Hydroparken,0.84
+2026-03-04,787,Kirkegata 15,-5.74
+2026-03-04,970,Enerhaugen,1.51
+2026-03-04,1009,Borgenveien,2.27
+2026-03-04,1023,Professor Aschehougs plass,-0.63
+2026-03-04,1101,Stortingstunnelen,-1.53
+2026-03-04,1755,Aker Brygge 1 mot Nasjonalmuseet,0.84
+2026-03-04,1919,Kværnerveien,0.84
+2026-03-04,2270,Lørenporten,3.42
+2026-03-04,2280,Klingenberggata,-2.51
+2026-03-04,2304,Hedmarksgata,1.73
+2026-03-04,2305,Hesselbergs Gate,1.43
+2026-03-04,2306,Økern Portal,-0.84
+2026-03-04,2307,Domus Athletica,1.43
+2026-03-04,2308,Gunerius,-0.17
+2026-03-04,2309,Ulven Torg,0.99
+2026-03-04,2315,Rostockgata,0.11
+2026-03-04,2328,The Hub,-0.85
+2026-03-04,2329,Via Vika,1.07
+2026-03-04,2330,Stjerneplassen,-1.67
+2026-03-04,2332,Krohgstøtten hospital,-1.55
+2026-03-04,2333,Akerselvallmenningen,-0.67
+2026-03-04,2334,Nybrua holdeplass,-0.13
+2026-03-04,2337,Universitetsgata,-2.11
+2026-03-04,2339,Elgsletta,0.52
+2026-03-04,2340,Tiedemannsparken,1.72
+2026-03-04,2347,Huk 2,0.65
+2026-03-04,2349,Maritimt Museum,-2.46
+2026-03-04,2350,Blindern T-Bane,-0.89
+2026-03-04,2351,Sogn Studentby,2.32
+2026-03-04,2355,Økern T-bane,0.91
+2026-03-04,2357,Aker Brygge 2 mot Rådhusplassen,1.07
+2026-03-04,2358,Aker Brygge 3 mot Fergene,4.66
+2026-03-04,3725,Vestre Aker Kirke,-1.55
+2026-03-04,4552,Bryn Brannstasjon,1.43
+2026-03-04,4683,Valle Vision,-2.07
+2026-03-04,5113,Leirfallsgata,1.55
+2026-03-04,5217,Egertorget,-2.07
+2026-03-04,5220,Blindern vgs,-0.86
+2026-03-04,5424,Makrellbekken T,1.96
+2026-03-04,5431,NRK,1.82
+2026-03-04,6026,Østbanehallen,0.65

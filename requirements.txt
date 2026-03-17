@@ -8,3 +8,4 @@ seaborn
 plotly
 folium
 streamlit-folium
+pydeck

@@ -1,63 +1,154 @@
-date,priority_rank,station_id,station_name,predicted_net_flow,risk_type,bikes_to_move,recommended_action,deadline,estimated_minutes_saved
-2026-03-02,1,452,Vippetangen vest,-15.48,surplus,15,Remove bikes,Before 06:00,15
-2026-03-02,2,611,Bankplassen,-11.79,surplus,12,Remove bikes,Before 06:00,15
-2026-03-02,3,464,Sukkerbiten,6.85,shortage,7,Add bikes,Before 06:00,15
-2026-03-02,4,479,Tjuvholmen,-6.83,surplus,7,Remove bikes,Before 06:00,15
-2026-03-02,5,787,Kirkegata 15,-5.96,surplus,6,Remove bikes,Before 06:00,15
-2026-03-02,6,735,Oslo Hospital,4.69,shortage,5,Add bikes,Before 06:00,15
-2026-03-02,7,2358,Aker Brygge 3 mot Fergene,4.53,shortage,5,Add bikes,Before 06:00,15
-2026-03-02,8,738,Lodalen busstopp,4.39,shortage,4,Add bikes,Before 06:00,15
-2026-03-02,9,429,Thune,-3.65,surplus,4,Remove bikes,Before 06:00,15
-2026-03-02,10,573,Tordenskiolds gate,-3.64,surplus,4,Remove bikes,Before 06:00,15
-2026-03-02,11,480,Helga Helgesens plass,3.48,shortage,3,Add bikes,Before 06:00,15
-2026-03-02,12,625,Spikersuppa Øst,-3.02,surplus,3,Remove bikes,Before 06:00,15
-2026-03-02,13,623,7. juni-plassen,-3.0,surplus,3,Remove bikes,Before 06:00,15
-2026-03-02,14,542,Grünerhagen Nord,2.69,shortage,3,Add bikes,Before 06:00,15
-2026-03-02,15,545,Arkaden Sør,-2.54,surplus,3,Remove bikes,Before 06:00,15
-2026-03-02,16,449,Ruseløkkgården,-2.54,surplus,3,Remove bikes,Before 06:00,15
-2026-03-02,17,571,Over Rådhusgata,-2.54,surplus,3,Remove bikes,Before 06:00,15
-2026-03-02,18,495,Vaterlandsparken,-2.38,surplus,2,Remove bikes,Before 06:00,15
-2026-03-02,19,577,Arkaden Nord,-2.37,surplus,2,Remove bikes,Before 06:00,15
-2026-03-02,20,574,Annette Thommessens Plass,-2.37,surplus,2,Remove bikes,Before 06:00,15
-2026-03-02,21,2280,Klingenberggata,-2.37,surplus,2,Remove bikes,Before 06:00,15
-2026-03-02,22,396,Kirkeristen,-2.35,surplus,2,Remove bikes,Before 06:00,15
-2026-03-02,23,481,Rådhusgata,-2.35,surplus,2,Remove bikes,Before 06:00,15
-2026-03-02,24,392,Sjøsiden 2 ved fontenen,2.31,shortage,2,Add bikes,Before 06:00,15
-2026-03-02,25,506,Botanisk Hage vest,2.26,shortage,2,Add bikes,Before 06:00,15
-2026-03-02,26,455,Sofienbergparken sør,2.25,shortage,2,Add bikes,Before 06:00,15
-2026-03-02,27,460,Botanisk Hage sør,2.25,shortage,2,Add bikes,Before 06:00,15
-2026-03-02,28,478,Jernbanetorget,2.07,shortage,2,Add bikes,Before 06:00,15
-2026-03-03,1,452,Vippetangen vest,-15.12,surplus,15,Remove bikes,Before 06:00,15
-2026-03-03,2,611,Bankplassen,-12.55,surplus,13,Remove bikes,Before 06:00,15
-2026-03-03,3,464,Sukkerbiten,11.6,shortage,12,Add bikes,Before 06:00,15
-2026-03-03,4,479,Tjuvholmen,-8.01,surplus,8,Remove bikes,Before 06:00,15
-2026-03-03,5,787,Kirkegata 15,-5.73,surplus,6,Remove bikes,Before 06:00,15
-2026-03-03,6,586,Københavngata busstopp,5.51,shortage,6,Add bikes,Before 06:00,15
-2026-03-03,7,456,Frognerstranda,5.13,shortage,5,Add bikes,Before 06:00,15
-2026-03-03,8,735,Oslo Hospital,4.55,shortage,5,Add bikes,Before 06:00,15
-2026-03-03,9,501,Krebs' gate,4.39,shortage,4,Add bikes,Before 06:00,15
-2026-03-03,10,738,Lodalen busstopp,3.38,shortage,3,Add bikes,Before 06:00,15
-2026-03-03,11,440,Lakkegata,3.25,shortage,3,Add bikes,Before 06:00,15
-2026-03-03,12,429,Thune,-3.21,surplus,3,Remove bikes,Before 06:00,15
-2026-03-03,13,623,7. juni-plassen,-3.02,surplus,3,Remove bikes,Before 06:00,15
-2026-03-03,14,573,Tordenskiolds gate,-3.01,surplus,3,Remove bikes,Before 06:00,15
-2026-03-03,15,480,Helga Helgesens plass,2.77,shortage,3,Add bikes,Before 06:00,15
-2026-03-03,16,542,Grünerhagen Nord,2.71,shortage,3,Add bikes,Before 06:00,15
-2026-03-03,17,423,Schous plass,2.68,shortage,3,Add bikes,Before 06:00,15
-2026-03-03,18,571,Over Rådhusgata,-2.68,surplus,3,Remove bikes,Before 06:00,15
-2026-03-03,19,625,Spikersuppa Øst,-2.63,surplus,3,Remove bikes,Before 06:00,15
-2026-03-03,20,574,Annette Thommessens Plass,-2.57,surplus,3,Remove bikes,Before 06:00,15
-2026-03-03,21,2280,Klingenberggata,-2.51,surplus,3,Remove bikes,Before 06:00,15
-2026-03-03,22,438,BI Nydalen,-2.48,surplus,2,Remove bikes,Before 06:00,15
-2026-03-03,23,577,Arkaden Nord,-2.48,surplus,2,Remove bikes,Before 06:00,15
-2026-03-03,24,392,Sjøsiden 2 ved fontenen,2.32,shortage,2,Add bikes,Before 06:00,15
-2026-03-03,25,478,Jernbanetorget,2.31,shortage,2,Add bikes,Before 06:00,15
-2026-03-03,26,437,Sentrum Scene,-2.27,surplus,2,Remove bikes,Before 06:00,15
-2026-03-03,27,380,Bentsebrugata,2.26,shortage,2,Add bikes,Before 06:00,15
-2026-03-03,28,485,Sommerfrydhagen,2.26,shortage,2,Add bikes,Before 06:00,15
-2026-03-03,29,499,Bjerregaards gate,2.25,shortage,2,Add bikes,Before 06:00,15
-2026-03-03,30,2337,Universitetsgata,-2.08,surplus,2,Remove bikes,Before 06:00,15
-2026-03-03,31,418,Norsk Folkemuseum,-2.05,surplus,2,Remove bikes,Before 06:00,15
-2026-03-03,32,430,Spikersuppa Vest,-2.05,surplus,2,Remove bikes,Before 06:00,15
-2026-03-03,33,396,Kirkeristen,-2.03,surplus,2,Remove bikes,Before 06:00,15
-2026-03-03,34,449,Ruseløkkgården,-2.02,surplus,2,Remove bikes,Before 06:00,15
+date,priority_rank,station_id,station_name,predicted_net_flow,risk_type,bikes_to_move,recommended_action,deadline
+2026-02-02,1,452,Vippetangen vest,-9.24,surplus,9,Remove bikes,Before 06:00
+2026-02-02,2,611,Bankplassen,-6.34,surplus,6,Remove bikes,Before 06:00
+2026-02-02,3,479,Tjuvholmen,-5.15,surplus,5,Remove bikes,Before 06:00
+2026-02-02,4,464,Sukkerbiten,3.08,shortage,3,Add bikes,Before 06:00
+2026-02-02,5,625,Spikersuppa Øst,-2.67,surplus,3,Remove bikes,Before 06:00
+2026-02-02,6,787,Kirkegata 15,-2.22,surplus,2,Remove bikes,Before 06:00
+2026-02-02,7,507,Jens Bjelkes Gate,2.17,shortage,2,Add bikes,Before 06:00
+2026-02-02,8,2358,Aker Brygge 3 mot Fergene,2.07,shortage,2,Add bikes,Before 06:00
+2026-02-02,9,468,Skillebekk,2.03,shortage,2,Add bikes,Before 06:00
+2026-02-02,10,2357,Aker Brygge 2 mot Rådhusplassen,2.0,shortage,2,Add bikes,Before 06:00
+2026-02-03,1,452,Vippetangen vest,-9.23,surplus,9,Remove bikes,Before 06:00
+2026-02-03,2,611,Bankplassen,-5.65,surplus,6,Remove bikes,Before 06:00
+2026-02-03,3,479,Tjuvholmen,-3.64,surplus,4,Remove bikes,Before 06:00
+2026-02-03,4,464,Sukkerbiten,3.08,shortage,3,Add bikes,Before 06:00
+2026-02-03,5,2358,Aker Brygge 3 mot Fergene,2.39,shortage,2,Add bikes,Before 06:00
+2026-02-03,6,735,Oslo Hospital,2.38,shortage,2,Add bikes,Before 06:00
+2026-02-03,7,787,Kirkegata 15,-2.23,surplus,2,Remove bikes,Before 06:00
+2026-02-03,8,2357,Aker Brygge 2 mot Rådhusplassen,2.14,shortage,2,Add bikes,Before 06:00
+2026-02-03,9,481,Rådhusgata,-2.09,surplus,2,Remove bikes,Before 06:00
+2026-02-04,1,452,Vippetangen vest,-9.2,surplus,9,Remove bikes,Before 06:00
+2026-02-04,2,611,Bankplassen,-5.12,surplus,5,Remove bikes,Before 06:00
+2026-02-04,3,464,Sukkerbiten,4.34,shortage,4,Add bikes,Before 06:00
+2026-02-04,4,2358,Aker Brygge 3 mot Fergene,3.93,shortage,4,Add bikes,Before 06:00
+2026-02-04,5,479,Tjuvholmen,-3.83,surplus,4,Remove bikes,Before 06:00
+2026-02-04,6,571,Over Rådhusgata,-2.13,surplus,2,Remove bikes,Before 06:00
+2026-02-04,7,541,Langkaia,-2.12,surplus,2,Remove bikes,Before 06:00
+2026-02-05,1,452,Vippetangen vest,-8.04,surplus,8,Remove bikes,Before 06:00
+2026-02-05,2,611,Bankplassen,-5.11,surplus,5,Remove bikes,Before 06:00
+2026-02-05,3,464,Sukkerbiten,4.9,shortage,5,Add bikes,Before 06:00
+2026-02-05,4,2358,Aker Brygge 3 mot Fergene,3.27,shortage,3,Add bikes,Before 06:00
+2026-02-05,5,479,Tjuvholmen,-2.97,surplus,3,Remove bikes,Before 06:00
+2026-02-05,6,2357,Aker Brygge 2 mot Rådhusplassen,2.11,shortage,2,Add bikes,Before 06:00
+2026-02-05,7,2330,Stjerneplassen,-2.04,surplus,2,Remove bikes,Before 06:00
+2026-02-05,8,390,Saga Kino,-2.0,surplus,2,Remove bikes,Before 06:00
+2026-02-06,1,452,Vippetangen vest,-8.97,surplus,9,Remove bikes,Before 06:00
+2026-02-06,2,611,Bankplassen,-4.6,surplus,5,Remove bikes,Before 06:00
+2026-02-06,3,464,Sukkerbiten,4.16,shortage,4,Add bikes,Before 06:00
+2026-02-06,4,2358,Aker Brygge 3 mot Fergene,3.28,shortage,3,Add bikes,Before 06:00
+2026-02-06,5,479,Tjuvholmen,-3.07,surplus,3,Remove bikes,Before 06:00
+2026-02-09,1,452,Vippetangen vest,-8.79,surplus,9,Remove bikes,Before 06:00
+2026-02-09,2,611,Bankplassen,-4.33,surplus,4,Remove bikes,Before 06:00
+2026-02-09,3,464,Sukkerbiten,4.21,shortage,4,Add bikes,Before 06:00
+2026-02-09,4,479,Tjuvholmen,-2.91,surplus,3,Remove bikes,Before 06:00
+2026-02-09,5,2358,Aker Brygge 3 mot Fergene,2.48,shortage,2,Add bikes,Before 06:00
+2026-02-10,1,452,Vippetangen vest,-9.76,surplus,10,Remove bikes,Before 06:00
+2026-02-10,2,611,Bankplassen,-6.08,surplus,6,Remove bikes,Before 06:00
+2026-02-10,3,464,Sukkerbiten,5.28,shortage,5,Add bikes,Before 06:00
+2026-02-10,4,479,Tjuvholmen,-3.06,surplus,3,Remove bikes,Before 06:00
+2026-02-10,5,551,Olaf Ryes plass,2.23,shortage,2,Add bikes,Before 06:00
+2026-02-10,6,2358,Aker Brygge 3 mot Fergene,2.18,shortage,2,Add bikes,Before 06:00
+2026-02-11,1,452,Vippetangen vest,-9.27,surplus,9,Remove bikes,Before 06:00
+2026-02-11,2,611,Bankplassen,-6.0,surplus,6,Remove bikes,Before 06:00
+2026-02-11,3,464,Sukkerbiten,5.42,shortage,5,Add bikes,Before 06:00
+2026-02-11,4,586,Københavngata busstopp,2.87,shortage,3,Add bikes,Before 06:00
+2026-02-11,5,479,Tjuvholmen,-2.77,surplus,3,Remove bikes,Before 06:00
+2026-02-11,6,735,Oslo Hospital,2.22,shortage,2,Add bikes,Before 06:00
+2026-02-11,7,551,Olaf Ryes plass,2.16,shortage,2,Add bikes,Before 06:00
+2026-02-11,8,541,Langkaia,-2.08,surplus,2,Remove bikes,Before 06:00
+2026-02-11,9,574,Annette Thommessens Plass,-2.07,surplus,2,Remove bikes,Before 06:00
+2026-02-11,10,429,Thune,-2.02,surplus,2,Remove bikes,Before 06:00
+2026-02-12,1,452,Vippetangen vest,-9.17,surplus,9,Remove bikes,Before 06:00
+2026-02-12,2,611,Bankplassen,-6.03,surplus,6,Remove bikes,Before 06:00
+2026-02-12,3,464,Sukkerbiten,5.5,shortage,5,Add bikes,Before 06:00
+2026-02-12,4,479,Tjuvholmen,-4.79,surplus,5,Remove bikes,Before 06:00
+2026-02-12,5,2358,Aker Brygge 3 mot Fergene,2.78,shortage,3,Add bikes,Before 06:00
+2026-02-12,6,456,Frognerstranda,2.62,shortage,3,Add bikes,Before 06:00
+2026-02-13,1,452,Vippetangen vest,-9.21,surplus,9,Remove bikes,Before 06:00
+2026-02-13,2,611,Bankplassen,-5.79,surplus,6,Remove bikes,Before 06:00
+2026-02-13,3,464,Sukkerbiten,4.88,shortage,5,Add bikes,Before 06:00
+2026-02-13,4,479,Tjuvholmen,-3.59,surplus,4,Remove bikes,Before 06:00
+2026-02-13,5,456,Frognerstranda,3.08,shortage,3,Add bikes,Before 06:00
+2026-02-13,6,2357,Aker Brygge 2 mot Rådhusplassen,2.16,shortage,2,Add bikes,Before 06:00
+2026-02-13,7,429,Thune,-2.06,surplus,2,Remove bikes,Before 06:00
+2026-02-13,8,558,Dokkveien,-2.03,surplus,2,Remove bikes,Before 06:00
+2026-02-16,1,452,Vippetangen vest,-9.27,surplus,9,Remove bikes,Before 06:00
+2026-02-16,2,611,Bankplassen,-6.0,surplus,6,Remove bikes,Before 06:00
+2026-02-16,3,464,Sukkerbiten,5.28,shortage,5,Add bikes,Before 06:00
+2026-02-16,4,479,Tjuvholmen,-3.77,surplus,4,Remove bikes,Before 06:00
+2026-02-16,5,456,Frognerstranda,2.82,shortage,3,Add bikes,Before 06:00
+2026-02-17,1,452,Vippetangen vest,-9.24,surplus,9,Remove bikes,Before 06:00
+2026-02-17,2,611,Bankplassen,-5.56,surplus,6,Remove bikes,Before 06:00
+2026-02-17,3,464,Sukkerbiten,4.84,shortage,5,Add bikes,Before 06:00
+2026-02-17,4,456,Frognerstranda,3.08,shortage,3,Add bikes,Before 06:00
+2026-02-17,5,479,Tjuvholmen,-2.95,surplus,3,Remove bikes,Before 06:00
+2026-02-17,6,541,Langkaia,-2.43,surplus,2,Remove bikes,Before 06:00
+2026-02-17,7,787,Kirkegata 15,-2.09,surplus,2,Remove bikes,Before 06:00
+2026-02-18,1,452,Vippetangen vest,-9.28,surplus,9,Remove bikes,Before 06:00
+2026-02-18,2,611,Bankplassen,-5.62,surplus,6,Remove bikes,Before 06:00
+2026-02-18,3,464,Sukkerbiten,5.26,shortage,5,Add bikes,Before 06:00
+2026-02-18,4,479,Tjuvholmen,-2.78,surplus,3,Remove bikes,Before 06:00
+2026-02-18,5,787,Kirkegata 15,-2.43,surplus,2,Remove bikes,Before 06:00
+2026-02-18,6,481,Rådhusgata,-2.06,surplus,2,Remove bikes,Before 06:00
+2026-02-19,1,452,Vippetangen vest,-9.04,surplus,9,Remove bikes,Before 06:00
+2026-02-19,2,611,Bankplassen,-4.61,surplus,5,Remove bikes,Before 06:00
+2026-02-19,3,464,Sukkerbiten,4.28,shortage,4,Add bikes,Before 06:00
+2026-02-19,4,443,Sjøsiden 1 ved trappen,2.84,shortage,3,Add bikes,Before 06:00
+2026-02-19,5,456,Frognerstranda,2.82,shortage,3,Add bikes,Before 06:00
+2026-02-19,6,787,Kirkegata 15,-2.55,surplus,3,Remove bikes,Before 06:00
+2026-02-19,7,479,Tjuvholmen,-2.25,surplus,2,Remove bikes,Before 06:00
+2026-02-20,1,452,Vippetangen vest,-9.08,surplus,9,Remove bikes,Before 06:00
+2026-02-20,2,611,Bankplassen,-4.29,surplus,4,Remove bikes,Before 06:00
+2026-02-20,3,464,Sukkerbiten,4.16,shortage,4,Add bikes,Before 06:00
+2026-02-20,4,586,Københavngata busstopp,2.42,shortage,2,Add bikes,Before 06:00
+2026-02-20,5,443,Sjøsiden 1 ved trappen,2.18,shortage,2,Add bikes,Before 06:00
+2026-02-20,6,456,Frognerstranda,2.16,shortage,2,Add bikes,Before 06:00
+2026-02-20,7,479,Tjuvholmen,-2.07,surplus,2,Remove bikes,Before 06:00
+2026-02-23,1,452,Vippetangen vest,-8.97,surplus,9,Remove bikes,Before 06:00
+2026-02-23,2,611,Bankplassen,-4.21,surplus,4,Remove bikes,Before 06:00
+2026-02-23,3,464,Sukkerbiten,3.24,shortage,3,Add bikes,Before 06:00
+2026-02-23,4,456,Frognerstranda,2.25,shortage,2,Add bikes,Before 06:00
+2026-02-24,1,452,Vippetangen vest,-7.86,surplus,8,Remove bikes,Before 06:00
+2026-02-24,2,611,Bankplassen,-3.75,surplus,4,Remove bikes,Before 06:00
+2026-02-24,3,456,Frognerstranda,2.24,shortage,2,Add bikes,Before 06:00
+2026-02-24,4,787,Kirkegata 15,-2.23,surplus,2,Remove bikes,Before 06:00
+2026-02-24,5,464,Sukkerbiten,2.15,shortage,2,Add bikes,Before 06:00
+2026-02-24,6,738,Lodalen busstopp,2.02,shortage,2,Add bikes,Before 06:00
+2026-02-25,1,452,Vippetangen vest,-7.78,surplus,8,Remove bikes,Before 06:00
+2026-02-25,2,611,Bankplassen,-3.83,surplus,4,Remove bikes,Before 06:00
+2026-02-25,3,464,Sukkerbiten,3.17,shortage,3,Add bikes,Before 06:00
+2026-02-25,4,571,Over Rådhusgata,-2.13,surplus,2,Remove bikes,Before 06:00
+2026-02-25,5,787,Kirkegata 15,-2.07,surplus,2,Remove bikes,Before 06:00
+2026-02-25,6,623,7. juni-plassen,-2.06,surplus,2,Remove bikes,Before 06:00
+2026-02-25,7,738,Lodalen busstopp,2.02,shortage,2,Add bikes,Before 06:00
+2026-02-26,1,452,Vippetangen vest,-9.55,surplus,10,Remove bikes,Before 06:00
+2026-02-26,2,611,Bankplassen,-6.15,surplus,6,Remove bikes,Before 06:00
+2026-02-26,3,464,Sukkerbiten,4.43,shortage,4,Add bikes,Before 06:00
+2026-02-26,4,479,Tjuvholmen,-3.0,surplus,3,Remove bikes,Before 06:00
+2026-02-26,5,443,Sjøsiden 1 ved trappen,2.64,shortage,3,Add bikes,Before 06:00
+2026-02-26,6,787,Kirkegata 15,-2.51,surplus,3,Remove bikes,Before 06:00
+2026-02-26,7,735,Oslo Hospital,2.24,shortage,2,Add bikes,Before 06:00
+2026-02-26,8,456,Frognerstranda,2.02,shortage,2,Add bikes,Before 06:00
+2026-02-27,1,452,Vippetangen vest,-8.04,surplus,8,Remove bikes,Before 06:00
+2026-02-27,2,611,Bankplassen,-5.13,surplus,5,Remove bikes,Before 06:00
+2026-02-27,3,464,Sukkerbiten,3.54,shortage,4,Add bikes,Before 06:00
+2026-02-27,4,479,Tjuvholmen,-2.98,surplus,3,Remove bikes,Before 06:00
+2026-02-27,5,787,Kirkegata 15,-2.54,surplus,3,Remove bikes,Before 06:00
+2026-02-27,6,735,Oslo Hospital,2.15,shortage,2,Add bikes,Before 06:00
+2026-02-27,7,456,Frognerstranda,2.06,shortage,2,Add bikes,Before 06:00
+2026-03-02,1,452,Vippetangen vest,-8.18,surplus,8,Remove bikes,Before 06:00
+2026-03-02,2,611,Bankplassen,-5.34,surplus,5,Remove bikes,Before 06:00
+2026-03-02,3,464,Sukkerbiten,3.51,shortage,4,Add bikes,Before 06:00
+2026-03-02,4,479,Tjuvholmen,-3.04,surplus,3,Remove bikes,Before 06:00
+2026-03-02,5,787,Kirkegata 15,-2.86,surplus,3,Remove bikes,Before 06:00
+2026-03-02,6,2358,Aker Brygge 3 mot Fergene,2.55,shortage,3,Add bikes,Before 06:00
+2026-03-02,7,735,Oslo Hospital,2.03,shortage,2,Add bikes,Before 06:00
+2026-03-03,1,452,Vippetangen vest,-8.08,surplus,8,Remove bikes,Before 06:00
+2026-03-03,2,611,Bankplassen,-6.3,surplus,6,Remove bikes,Before 06:00
+2026-03-03,3,464,Sukkerbiten,5.48,shortage,5,Add bikes,Before 06:00
+2026-03-03,4,479,Tjuvholmen,-3.68,surplus,4,Remove bikes,Before 06:00
+2026-03-03,5,787,Kirkegata 15,-2.9,surplus,3,Remove bikes,Before 06:00
+2026-03-03,6,586,Københavngata busstopp,2.29,shortage,2,Add bikes,Before 06:00
+2026-03-03,7,456,Frognerstranda,2.29,shortage,2,Add bikes,Before 06:00
+2026-03-03,8,735,Oslo Hospital,2.02,shortage,2,Add bikes,Before 06:00

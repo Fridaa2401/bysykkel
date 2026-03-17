@@ -1,5 +1,6 @@
 import pandas as pd
 import streamlit as st
+import pydeck as pdk
 from pathlib import Path
 
 st.set_page_config(
@@ -12,6 +13,8 @@ st.set_page_config(
 # -----------------------------
 BASE_DIR = Path(__file__).resolve().parents[1]
 
+status_path = BASE_DIR / "outputs" / "predictions" / "station_status_table.csv"
+movement_path = BASE_DIR / "outputs" / "predictions" / "movement_plan.csv"
 predictions_path = BASE_DIR / "outputs" / "predictions" / "rebalancing_action_table.csv"
 impact_path = BASE_DIR / "outputs" / "tables" / "daily_impact_summary.csv"
 comparison_path = BASE_DIR / "outputs" / "tables" / "model_comparison.csv"
@@ -20,12 +23,14 @@ feature_importance_path = BASE_DIR / "outputs" / "figures" / "feature_importance
 # -----------------------------
 # Load data
 # -----------------------------
+station_status = pd.read_csv(status_path)
 action_table = pd.read_csv(predictions_path)
+movement_plan = pd.read_csv(movement_path)
 daily_impact = pd.read_csv(impact_path)
 model_comparison = pd.read_csv(comparison_path)
 
-action_table["date"] = pd.to_datetime(action_table["date"])
-daily_impact["date"] = pd.to_datetime(daily_impact["date"])
+for df in [station_status, action_table, movement_plan, daily_impact]:
+    df["date"] = pd.to_datetime(df["date"])
 
 # -----------------------------
 # Sidebar controls
@@ -44,7 +49,9 @@ selected_date = st.sidebar.selectbox(
     index=len(available_dates) - 1
 )
 
+selected_status = station_status[station_status["date"].dt.date == selected_date].copy()
 selected_action = action_table[action_table["date"].dt.date == selected_date].copy()
+selected_moves = movement_plan[movement_plan["date"].dt.date == selected_date].copy()
 selected_impact = daily_impact[daily_impact["date"].dt.date == selected_date].copy()
 
 if not selected_impact.empty:
@@ -82,13 +89,15 @@ full_cols = [
 # Page 1: Operational Plan
 # -----------------------------
 if page == "Operational Plan":
-    st.title("Oslo Bysykkel Morning Rebalancing Optimizer")
+    st.title("Oslo Bysykkel Next-Morning Rebalancing Dashboard")
 
     st.markdown(
         """
-        This view shows the **next-morning rebalancing plan** based on the most recently available historical trip data.
-        It answers three practical questions:
-        **Which stations need action, how many bikes should be moved, and what is the expected operational impact?**
+         This view shows the **automatic rebalancing plan** for the selected operational day.
+         The goal is to support morning redistribution planning by showing:
+         - which stations are expected to become unbalanced
+         - how many bicycles need to be moved
+         - where bicycles should be moved from and to
         """
     )
 
@@ -110,41 +119,50 @@ if page == "Operational Plan":
         f"A total of {total_bikes_moved} bikes should be redistributed before 06:00."
     )
 
+
+    st.subheader("Automatic Rebalancing Plan")
+    st.markdown(
+        """
+        The table below shows the suggested bicycle movements between stations.
+        """
+    )
+
+    if not selected_moves.empty:
+        st.dataframe(
+            selected_moves[[
+                "move_rank",
+                "from_station_name",
+                "to_station_name",
+                "bikes_to_move"
+            ]],
+            use_container_width=True
+        )
+    else:
+        st.warning("No movement plan available for the selected date.")
+
     st.subheader("Stations Requiring Immediate Action")
-    st.markdown(
-        """
-        These are the highest-priority stations for the selected day, ranked by predicted imbalance severity.
-        """
-    )
-
     st.dataframe(
-        selected_action[priority_cols]
-        .sort_values("priority_rank")
-        .head(10),
+        selected_action[[
+            "priority_rank",
+            "station_name",
+            "risk_type",
+            "bikes_to_move",
+            "recommended_action",
+            "deadline"
+        ]].sort_values("priority_rank").head(10),
         use_container_width=True
     )
 
-    st.subheader("Full Rebalancing Action Table")
-    st.markdown(
-        """
-        The full action table below provides the recommended intervention for each station identified as unbalanced.
-        """
-    )
+    st.subheader("Download Operational Files")
 
-    st.dataframe(
-        selected_action[full_cols].sort_values("priority_rank"),
-        use_container_width=True
-    )
-
-    st.subheader("Download Operational Action Plan")
-    csv_data = selected_action[full_cols].sort_values("priority_rank").to_csv(index=False).encode("utf-8")
-
+    movement_csv = selected_moves.to_csv(index=False).encode("utf-8")
     st.download_button(
-        label="Download selected day action plan (CSV)",
-        data=csv_data,
-        file_name=f"rebalancing_action_plan_{selected_date}.csv",
+        label="Download movement plan (CSV)",
+        data=movement_csv,
+        file_name=f"movement_plan_{selected_date}.csv",
         mime="text/csv"
     )
+
 
 # -----------------------------
 # Page 2: Network Overview
@@ -154,28 +172,72 @@ elif page == "Network Overview":
 
     st.markdown(
         """
-        This view provides a simple overview of predicted **shortage** and **surplus** conditions across the network
-        for the selected operational day.
+        This view shows the predicted status of all stations in the network for the selected morning.
+        - **Red** = expected shortage / risk of empty station  
+        - **Blue** = expected surplus / risk of full station  
+        - **Green** = expected balanced station
         """
     )
 
-    st.info(
-        "A shortage means the station is expected to lose bikes during the morning rush. "
-        "A surplus means the station is expected to gain bikes and may risk reduced docking availability."
+    map_df = selected_status.dropna(subset=["station_latitude", "station_longitude"]).copy()
+
+    color_map = {
+        "shortage": [255, 99, 71],   # red
+        "surplus": [65, 105, 225],   # blue
+        "balanced": [60, 179, 113]   # green
+    }
+
+    if not map_df.empty:
+        map_df["color"] = map_df["risk_type"].map(color_map)
+        map_df["radius"] = map_df["bikes_to_move"].replace(0, 1) * 70
+
+        layer = pdk.Layer(
+            "ScatterplotLayer",
+            data=map_df,
+            get_position='[station_longitude, station_latitude]',
+            get_fill_color="color",
+            get_radius="radius",
+            pickable=True,
+            opacity=0.75,
+            stroked=True,
+            filled=True
+        )
+
+        view_state = pdk.ViewState(
+            latitude=59.9139,
+            longitude=10.7522,
+            zoom=11,
+            pitch=0
+        )
+
+        tooltip = {
+            "html": """
+                <b>Station:</b> {station_name}<br/>
+                <b>Status:</b> {risk_type}<br/>
+                <b>Predicted net flow:</b> {predicted_net_flow}<br/>
+                <b>Bikes to move:</b> {bikes_to_move}
+            """,
+            "style": {"backgroundColor": "white", "color": "black"}
+        }
+
+        st.pydeck_chart(
+            pdk.Deck(
+                layers=[layer],
+                initial_view_state=view_state,
+                tooltip=tooltip
+            )
+        )
+
+    st.subheader("Station Status Table")
+    st.dataframe(
+        selected_status[[
+            "station_name",
+            "predicted_net_flow",
+            "risk_type",
+            "bikes_to_move"
+        ]].sort_values("station_name"),
+        use_container_width=True
     )
-
-    st.subheader(f"Station Risk Breakdown for {selected_date}")
-
-    if not selected_action.empty:
-        risk_counts = selected_action["risk_type"].value_counts().reset_index()
-        risk_counts.columns = ["risk_type", "count"]
-        st.bar_chart(risk_counts.set_index("risk_type"))
-    else:
-        st.warning("No stations require intervention for the selected day.")
-
-    st.subheader("Action Summary")
-    summary_df = selected_action[["station_name", "risk_type", "bikes_to_move", "recommended_action"]].copy()
-    st.dataframe(summary_df, use_container_width=True)
 
 # -----------------------------
 # Page 3: Model Validation

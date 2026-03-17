@@ -1,0 +1,82 @@
+date,from_station_id,from_station_name,to_station_id,to_station_name,bikes_to_move,move_rank
+2026-02-10,452,Vippetangen vest,464,Sukkerbiten,5,1
+2026-02-05,452,Vippetangen vest,464,Sukkerbiten,5,2
+2026-03-03,452,Vippetangen vest,464,Sukkerbiten,5,3
+2026-02-12,452,Vippetangen vest,464,Sukkerbiten,5,4
+2026-02-18,452,Vippetangen vest,464,Sukkerbiten,5,5
+2026-02-16,452,Vippetangen vest,464,Sukkerbiten,4,6
+2026-02-16,452,Vippetangen vest,464,Sukkerbiten,1,7
+2026-02-11,452,Vippetangen vest,464,Sukkerbiten,5,8
+2026-02-17,452,Vippetangen vest,464,Sukkerbiten,3,9
+2026-02-17,452,Vippetangen vest,464,Sukkerbiten,2,10
+2026-02-13,452,Vippetangen vest,464,Sukkerbiten,5,11
+2026-02-09,452,Vippetangen vest,464,Sukkerbiten,2,12
+2026-02-09,452,Vippetangen vest,464,Sukkerbiten,2,13
+2026-02-06,452,Vippetangen vest,464,Sukkerbiten,4,14
+2026-02-20,452,Vippetangen vest,464,Sukkerbiten,3,15
+2026-02-20,452,Vippetangen vest,464,Sukkerbiten,1,16
+2026-02-04,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,4,17
+2026-02-19,452,Vippetangen vest,464,Sukkerbiten,4,18
+2026-02-26,452,Vippetangen vest,464,Sukkerbiten,4,19
+2026-02-27,452,Vippetangen vest,464,Sukkerbiten,4,20
+2026-03-02,452,Vippetangen vest,464,Sukkerbiten,1,21
+2026-03-02,452,Vippetangen vest,464,Sukkerbiten,3,22
+2026-02-04,452,Vippetangen vest,464,Sukkerbiten,4,23
+2026-02-17,452,Vippetangen vest,456,Frognerstranda,2,24
+2026-02-17,452,Vippetangen vest,456,Frognerstranda,1,25
+2026-02-02,452,Vippetangen vest,464,Sukkerbiten,3,26
+2026-02-19,452,Vippetangen vest,443,Sjøsiden 1 ved trappen,3,27
+2026-02-19,452,Vippetangen vest,456,Frognerstranda,2,28
+2026-02-19,452,Vippetangen vest,456,Frognerstranda,1,29
+2026-02-23,452,Vippetangen vest,464,Sukkerbiten,3,30
+2026-02-25,452,Vippetangen vest,464,Sukkerbiten,3,31
+2026-02-26,452,Vippetangen vest,443,Sjøsiden 1 ved trappen,2,32
+2026-02-26,452,Vippetangen vest,443,Sjøsiden 1 ved trappen,1,33
+2026-03-02,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,3,34
+2026-02-13,452,Vippetangen vest,456,Frognerstranda,3,35
+2026-02-16,452,Vippetangen vest,456,Frognerstranda,2,36
+2026-02-16,452,Vippetangen vest,456,Frognerstranda,1,37
+2026-02-12,452,Vippetangen vest,456,Frognerstranda,3,38
+2026-02-11,452,Vippetangen vest,586,Københavngata busstopp,3,39
+2026-02-12,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,2,40
+2026-02-12,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,1,41
+2026-02-05,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,3,42
+2026-02-03,452,Vippetangen vest,464,Sukkerbiten,3,43
+2026-02-06,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,2,44
+2026-02-06,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,1,45
+2026-03-02,452,Vippetangen vest,735,Oslo Hospital,2,46
+2026-02-02,452,Vippetangen vest,468,Skillebekk,2,47
+2026-02-02,452,Vippetangen vest,2357,Aker Brygge 2 mot Rådhusplassen,2,48
+2026-02-27,452,Vippetangen vest,456,Frognerstranda,2,49
+2026-02-03,452,Vippetangen vest,2357,Aker Brygge 2 mot Rådhusplassen,2,50
+2026-02-27,452,Vippetangen vest,735,Oslo Hospital,2,51
+2026-02-02,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,2,52
+2026-02-26,452,Vippetangen vest,456,Frognerstranda,2,53
+2026-02-26,452,Vippetangen vest,735,Oslo Hospital,1,54
+2026-02-26,452,Vippetangen vest,735,Oslo Hospital,1,55
+2026-03-03,452,Vippetangen vest,586,Københavngata busstopp,2,56
+2026-02-03,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,2,57
+2026-02-03,452,Vippetangen vest,735,Oslo Hospital,2,58
+2026-03-03,452,Vippetangen vest,456,Frognerstranda,1,59
+2026-03-03,452,Vippetangen vest,456,Frognerstranda,1,60
+2026-02-25,452,Vippetangen vest,738,Lodalen busstopp,2,61
+2026-02-24,452,Vippetangen vest,464,Sukkerbiten,2,62
+2026-02-24,452,Vippetangen vest,738,Lodalen busstopp,2,63
+2026-02-24,452,Vippetangen vest,456,Frognerstranda,1,64
+2026-02-24,452,Vippetangen vest,456,Frognerstranda,1,65
+2026-02-23,452,Vippetangen vest,456,Frognerstranda,2,66
+2026-02-20,452,Vippetangen vest,456,Frognerstranda,2,67
+2026-02-20,452,Vippetangen vest,443,Sjøsiden 1 ved trappen,2,68
+2026-02-20,452,Vippetangen vest,586,Københavngata busstopp,1,69
+2026-02-20,452,Vippetangen vest,586,Københavngata busstopp,1,70
+2026-02-05,452,Vippetangen vest,2357,Aker Brygge 2 mot Rådhusplassen,2,71
+2026-02-09,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,2,72
+2026-02-10,452,Vippetangen vest,551,Olaf Ryes plass,2,73
+2026-02-10,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,1,74
+2026-02-10,452,Vippetangen vest,2358,Aker Brygge 3 mot Fergene,1,75
+2026-02-11,452,Vippetangen vest,735,Oslo Hospital,2,76
+2026-02-02,452,Vippetangen vest,507,Jens Bjelkes Gate,2,77
+2026-02-11,452,Vippetangen vest,551,Olaf Ryes plass,2,78
+2026-02-13,452,Vippetangen vest,2357,Aker Brygge 2 mot Rådhusplassen,1,79
+2026-02-13,452,Vippetangen vest,2357,Aker Brygge 2 mot Rådhusplassen,1,80
+2026-03-03,452,Vippetangen vest,735,Oslo Hospital,2,81

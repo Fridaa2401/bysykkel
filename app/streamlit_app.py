@@ -2,6 +2,7 @@ import pandas as pd
 import streamlit as st
 import pydeck as pdk
 from pathlib import Path
+import numpy as np
 
 st.set_page_config(
     page_title="Oslo Bysykkel Morning Rebalancing Dashboard",
@@ -16,9 +17,9 @@ BASE_DIR = Path(__file__).resolve().parents[1]
 status_path = BASE_DIR / "outputs" / "predictions" / "station_status_table.csv"
 movement_path = BASE_DIR / "outputs" / "predictions" / "movement_plan.csv"
 predictions_path = BASE_DIR / "outputs" / "predictions" / "rebalancing_action_table.csv"
-impact_path = BASE_DIR / "outputs" / "tables" / "daily_impact_summary.csv"
 comparison_path = BASE_DIR / "outputs" / "tables" / "model_comparison.csv"
 feature_importance_path = BASE_DIR / "outputs" / "figures" / "feature_importance.png"
+weather_forecast_path = BASE_DIR / "data" / "weather" / "oslo_weather_forecast_daily.csv"
 
 # -----------------------------
 # Load data
@@ -26,11 +27,17 @@ feature_importance_path = BASE_DIR / "outputs" / "figures" / "feature_importance
 station_status = pd.read_csv(status_path)
 action_table = pd.read_csv(predictions_path)
 movement_plan = pd.read_csv(movement_path)
-daily_impact = pd.read_csv(impact_path)
 model_comparison = pd.read_csv(comparison_path)
+weather_forecast = pd.DataFrame()
 
-for df in [station_status, action_table, movement_plan, daily_impact]:
+if weather_forecast_path.exists():
+    weather_forecast = pd.read_csv(weather_forecast_path)
+
+for df in [station_status, action_table, movement_plan]:
     df["date"] = pd.to_datetime(df["date"])
+
+if not weather_forecast.empty:
+    weather_forecast["date"] = pd.to_datetime(weather_forecast["date"]).dt.date
 
 # -----------------------------
 # Sidebar controls
@@ -52,18 +59,10 @@ selected_date = st.sidebar.selectbox(
 selected_status = station_status[station_status["date"].dt.date == selected_date].copy()
 selected_action = action_table[action_table["date"].dt.date == selected_date].copy()
 selected_moves = movement_plan[movement_plan["date"].dt.date == selected_date].copy()
-selected_impact = daily_impact[daily_impact["date"].dt.date == selected_date].copy()
+selected_weather = weather_forecast[weather_forecast["date"] == selected_date].copy()
 
-if not selected_impact.empty:
-    stations_rebalanced = int(selected_impact["stations_rebalanced"].iloc[0])
-    total_bikes_moved = int(selected_impact["total_bikes_moved"].iloc[0])
-    estimated_minutes_saved = int(selected_impact["estimated_minutes_saved"].iloc[0])
-    estimated_truck_hours_saved = float(selected_impact["estimated_truck_hours_saved"].iloc[0])
-else:
-    stations_rebalanced = 0
-    total_bikes_moved = 0
-    estimated_minutes_saved = 0
-    estimated_truck_hours_saved = 0.0
+stations_rebalanced = len(selected_action)
+total_bikes_moved = int(selected_action["bikes_to_move"].sum()) if not selected_action.empty else 0
 
 priority_cols = [
     "priority_rank",
@@ -108,11 +107,48 @@ if page == "Operational Plan":
 
     st.subheader("Next Morning Rebalancing Plan")
 
-    col1, col2, col3, col4 = st.columns(4)
+    col1, col2 = st.columns(2)
     col1.metric("Stations requiring action", stations_rebalanced)
     col2.metric("Total bikes to redistribute", total_bikes_moved)
-    col3.metric("Estimated time saved (minutes)", estimated_minutes_saved)
-    col4.metric("Estimated truck hours saved", f"{estimated_truck_hours_saved:.2f}")
+
+    st.subheader("Morning Weather Forecast")
+
+    if not selected_weather.empty:
+        weather = selected_weather.iloc[0]
+
+        weather_cols = st.columns(5)
+        weather_cols[0].metric(
+            "Temperature",
+            f"{weather['temperature_mean_morning']:.1f} °C"
+        )
+        weather_cols[1].metric(
+            "Precipitation",
+            f"{weather['precipitation_sum_morning']:.1f} mm"
+        )
+        weather_cols[2].metric(
+            "Wind speed",
+            f"{weather['wind_speed_mean_morning']:.1f} m/s"
+        )
+        weather_cols[3].metric(
+            "Cloud cover",
+            f"{weather['cloud_cover_mean_morning']:.0f}%"
+        )
+        weather_cols[4].metric(
+            "Humidity",
+            f"{weather['humidity_mean_morning']:.0f}%"
+        )
+
+        rain_status = "Rain expected" if weather["is_rainy_morning"] else "No rain expected"
+        cold_status = "Cold morning" if weather["is_cold_morning"] else "Not a cold morning"
+        st.caption(
+            f"{rain_status}. {cold_status}. "
+            "Weather summary covers the 06:00-09:00 morning period and is used as model input."
+        )
+    else:
+        st.info(
+            "No weather forecast is available for the selected date. "
+            "Run `python src/download_weather_data.py` to refresh the weather data."
+        )
 
     st.success(
         f"For {selected_date}, {stations_rebalanced} stations require intervention. "
@@ -182,51 +218,84 @@ elif page == "Network Overview":
     map_df = selected_status.dropna(subset=["station_latitude", "station_longitude"]).copy()
 
     color_map = {
-        "shortage": [255, 99, 71],   # red
-        "surplus": [65, 105, 225],   # blue
-        "balanced": [60, 179, 113]   # green
+        "shortage": [220, 53, 69, 220],   # red
+        "surplus": [13, 110, 253, 220],   # blue
+        "balanced": [40, 167, 69, 120]   # green
     }
 
     if not map_df.empty:
-        map_df["color"] = map_df["risk_type"].map(color_map)
-        map_df["radius"] = map_df["bikes_to_move"].replace(0, 1) * 70
+        map_df["risk_type"] = map_df["risk_type"].fillna("balanced")
+        map_df["bikes_to_move"] = map_df["bikes_to_move"].fillna(0)
+        map_df["predicted_net_flow"] = map_df["predicted_net_flow"].fillna(0)
+
+        map_df["color"] = map_df["risk_type"].map(color_map).fillna(
+            pd.Series([[120, 120, 120, 160]] * len(map_df), index=map_df.index)
+        )
+
+        map_df["radius"] = np.where(
+            map_df["risk_type"] == "balanced",
+            60,
+            80 + np.sqrt(map_df["bikes_to_move"].clip(lower=0)) * 120
+        )
+
+        center_lat = map_df["station_latitude"].mean()
+        center_lon = map_df["station_longitude"].mean()
 
         layer = pdk.Layer(
             "ScatterplotLayer",
             data=map_df,
             get_position='[station_longitude, station_latitude]',
             get_fill_color="color",
+            get_line_color=[255, 255, 255, 180],
             get_radius="radius",
+            radius_units="meters",
+            radius_min_pixels=4,
+            radius_max_pixels=25,
             pickable=True,
-            opacity=0.75,
+            opacity=0.8,
             stroked=True,
-            filled=True
+            filled=True,
+            line_width_min_pixels=1,
         )
 
         view_state = pdk.ViewState(
-            latitude=59.9139,
-            longitude=10.7522,
-            zoom=11,
+            latitude=center_lat,
+            longitude=center_lon,
+            zoom=12,
             pitch=0
         )
 
         tooltip = {
             "html": """
-                <b>Station:</b> {station_name}<br/>
-                <b>Status:</b> {risk_type}<br/>
-                <b>Predicted net flow:</b> {predicted_net_flow}<br/>
-                <b>Bikes to move:</b> {bikes_to_move}
+                <div style="font-size: 13px;">
+                    <b>Station:</b> {station_name}<br/>
+                    <b>Status:</b> {risk_type}<br/>
+                    <b>Predicted net flow:</b> {predicted_net_flow}<br/>
+                    <b>Bikes to move:</b> {bikes_to_move}
+                </div>
             """,
-            "style": {"backgroundColor": "white", "color": "black"}
+            "style": {
+                "backgroundColor": "rgba(255, 255, 255, 0.95)",
+                "color": "#111",
+                "border": "1px solid #ddd",
+                "borderRadius": "8px",
+                "padding": "8px",
+                },
         }
+
+        st.caption("Bubble size reflects how many bikes may need to be moved.")
 
         st.pydeck_chart(
             pdk.Deck(
                 layers=[layer],
                 initial_view_state=view_state,
                 tooltip=tooltip
-            )
+            ),
+            use_container_width=True,
+            height=600,
         )
+    else:
+        st.warning("No station coordinates available for the selected date.")
 
     st.subheader("Station Status Table")
     st.dataframe(
@@ -234,8 +303,8 @@ elif page == "Network Overview":
             "station_name",
             "predicted_net_flow",
             "risk_type",
-            "bikes_to_move"
-        ]].sort_values("station_name"),
+            "bikes_to_move"]
+        ].sort_values(["risk_type", "bikes_to_move", "station_name"], ascending=[True, False, True]),
         use_container_width=True
     )
 
